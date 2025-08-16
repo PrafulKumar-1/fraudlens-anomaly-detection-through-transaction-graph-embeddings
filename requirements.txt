@@ -1,0 +1,6 @@
+pandas
+numpy
+networkx
+sklearn
+torch
+torch_geometric
